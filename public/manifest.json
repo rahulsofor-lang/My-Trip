@@ -1,0 +1,17 @@
+{
+  "name": "My Trip - Gestão Veicular",
+  "short_name": "My Trip",
+  "description": "Sua jornada inteligente. Economize e gerencie seu veículo.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#09090b",
+  "theme_color": "#14b8a6",
+  "icons": [
+    {
+      "src": "https://i.postimg.cc/06crxcSf/My-Trip.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
